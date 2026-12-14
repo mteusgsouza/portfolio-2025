@@ -22,7 +22,9 @@ function HomeProjects() {
     <HomeSection>
       <HomeSectionHeader href="/work" title={t('workTitle')} moreLabel={t('workMore')} />
       <Reveal delay={0.05}>
-      <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:px-0 md:pb-0 [&::-webkit-scrollbar]:hidden">
+      {/* Bleeds to the screen edges on mobile; scroll-padding keeps the
+          snapped card aligned with the container instead of the edge. */}
+      <div className="-mx-4 flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] md:mx-0 md:grid md:scroll-px-0 md:grid-cols-3 md:gap-6 md:overflow-visible md:px-0 md:pb-0 [&::-webkit-scrollbar]:hidden">
         {featured.map((project) => (
           <div key={project.num} className="w-[80%] shrink-0 snap-start md:w-auto">
             <Link
