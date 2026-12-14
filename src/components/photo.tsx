@@ -23,9 +23,12 @@ function Photo() {
         >
           <Image
             src="/assets/profile.png"
-            layout="fill"
+            fill
+            // Matches the rendered box (11rem / 16rem / 28rem) so the browser
+            // picks a candidate near the displayed size instead of 100vw.
+            sizes="(min-width: 1280px) 448px, (min-width: 640px) 256px, 176px"
             priority
-            quality={100}
+            quality={85}
             alt=""
             className="rounded-full object-contain mix-blend-multiply"
           />
