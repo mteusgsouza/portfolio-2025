@@ -5,7 +5,7 @@ import type { Locale } from '@/i18n/locale'
 import { trackSpotlight } from '@/lib/spotlight'
 import { services } from '@/static/services'
 import { useLocale, useTranslations } from 'next-intl'
-import Link from 'next/link'
+import { Link } from '@/i18n/navigation'
 import { BsArrowUpRight } from 'react-icons/bs'
 
 function ServicesList() {

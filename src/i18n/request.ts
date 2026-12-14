@@ -1,11 +1,9 @@
 import { getRequestConfig } from 'next-intl/server'
-import { cookies } from 'next/headers'
-import { defaultLocale, isLocale, LOCALE_COOKIE } from './locale'
+import { defaultLocale, isLocale } from './locale'
 
-export default getRequestConfig(async () => {
-  const cookieStore = await cookies()
-  const cookieLocale = cookieStore.get(LOCALE_COOKIE)?.value
-  const locale = isLocale(cookieLocale) ? cookieLocale : defaultLocale
+export default getRequestConfig(async ({ requestLocale }) => {
+  const requested = await requestLocale
+  const locale = isLocale(requested) ? requested : defaultLocale
 
   return {
     locale,

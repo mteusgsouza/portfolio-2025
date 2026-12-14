@@ -1,16 +1,18 @@
 import ClientProjects from '@/components/client-projects'
 import WorkProjects from '@/components/work-projects'
+import { resolveLocale, type LocaleParams } from '@/i18n/page'
+import { pageMetadata } from '@/lib/site'
 import { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 
-export async function generateMetadata(): Promise<Metadata> {
+export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
+  const locale = await resolveLocale(params)
   const t = await getTranslations('work')
-  return {
-    title: t('metaTitle'),
-  }
+  return pageMetadata(locale, '/work', t('metaTitle'), t('metaDescription'))
 }
 
-async function WorkPage() {
+async function WorkPage({ params }: LocaleParams) {
+  await resolveLocale(params)
   const t = await getTranslations('work')
   return (
     <section className="flex min-h-[80vh] flex-col justify-center pt-12 pb-20 xl:pt-0 xl:pb-32">

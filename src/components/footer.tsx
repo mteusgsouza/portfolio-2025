@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import { Link } from '@/i18n/navigation'
 import Social from './social'
 import { cn } from '@/lib/utils'
 import { getTranslations } from 'next-intl/server'

@@ -16,6 +16,7 @@ import { useForm } from 'react-hook-form'
 import { toast } from 'sonner'
 import { z } from 'zod'
 import { Textarea } from './ui/textarea'
+import { track } from '@/lib/analytics'
 
 function useFormSchema() {
   const t = useTranslations('form')
@@ -46,11 +47,15 @@ export default function FormContact() {
         body: JSON.stringify(values),
       })
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      track('generate_lead', { method: 'contact_form', page_path: window.location.pathname })
       toast.success(t('successTitle'), {
         description: t('successDescription'),
       })
       form.reset()
-    } catch {
+    } catch (error) {
+      track('contact_form_error', {
+        error_message: error instanceof Error ? error.message : 'unknown',
+      })
       toast.error(t('errorTitle'), {
         description: t('errorDescription'),
         duration: 12000,

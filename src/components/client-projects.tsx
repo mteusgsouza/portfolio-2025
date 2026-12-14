@@ -30,6 +30,9 @@ function ClientCard({
     >
       <Link
         href={url}
+        data-track="project_link_click"
+        data-track-project={name}
+        data-track-link-type="client_site"
         target="_blank"
         rel="noopener noreferrer"
         onMouseMove={trackSpotlight}

@@ -9,13 +9,13 @@ import { cn } from '@/lib/utils';
 import { Furigana } from '@/components/furigana';
 import { getYearsOfExperience } from '@/lib/experience';
 import { cvHref } from '@/lib/cv-href';
-import { defaultLocale, isLocale } from '@/i18n/locale';
-import { getLocale, getTranslations } from 'next-intl/server';
+import { resolveLocale, type LocaleParams } from '@/i18n/page';
+import { getTranslations } from 'next-intl/server';
 import { FiDownload } from 'react-icons/fi';
 
-export default async function Home() {
+export default async function Home({ params }: LocaleParams) {
+  const locale = await resolveLocale(params);
   const t = await getTranslations('home');
-  const locale = await getLocale();
   const isJa = locale === 'ja';
 
   return (
@@ -39,7 +39,7 @@ export default async function Home() {
               <span className="hidden sm:inline">{t('intro', { years: getYearsOfExperience() })}</span>
             </p>
             <div className='flex flex-col xl:flex-row items-center gap-8'>
-              <a href={cvHref(isLocale(locale) ? locale : defaultLocale)} target='_blank' rel='noopener noreferrer' download>
+              <a href={cvHref(locale)} target='_blank' rel='noopener noreferrer' download>
                 <Button variant="outline" size="lg" className='uppercase flex items-center gap-2'>
                   <span>{t('downloadCv')}</span>
                   <FiDownload className='text-xl' />

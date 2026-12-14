@@ -2,7 +2,7 @@
 import { links } from '@/static/menu-links'
 import { motion, useReducedMotion } from 'framer-motion'
 import { useTranslations } from 'next-intl'
-import { usePathname } from 'next/navigation'
+import { usePathname } from '@/i18n/navigation'
 
 // Total time until the page is fully revealed. Page content delays
 // (photo, skills, services-list, work-projects, client-projects) start

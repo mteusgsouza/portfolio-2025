@@ -1,4 +1,8 @@
 {
+  "meta": {
+    "title": "Mateus Souza | シニアWebデベロッパー (React・Next.js・TypeScript)",
+    "description": "React・Next.js・TypeScriptを専門とするシニアWebデベロッパー、Mateus Souzaのポートフォリオ。AI検索やRAGなどAIを組み込んだ高速なプロダクトを開発しています。"
+  },
   "nav": {
     "home": "ホーム",
     "services": "サービス",
@@ -42,6 +46,7 @@
   },
   "contact": {
     "metaTitle": "お問い合わせ",
+    "metaDescription": "プロジェクト、業務委託、採用のご相談はフォーム、メール、WhatsAppからMateus Souzaへ。",
     "title": "お問い合わせ",
     "viaEmail": "メールでのご連絡はこちら:",
     "viaPhone": "またはお電話でも:"
@@ -65,6 +70,7 @@
   },
   "services": {
     "metaTitle": "サービス",
+    "metaDescription": "Web開発サービス：Webサイト、Webアプリ、React・Next.jsによるフロントエンド、プロダクトへのAI導入。",
     "title": "サービス",
     "subtitle": "プロトタイプから本番運用まで。フロントエンド、モバイル、AIの組み込みを、普段から使っているツールで提供します。",
     "ctaEyebrow": "お気軽にご相談ください",
@@ -74,6 +80,7 @@
   },
   "work": {
     "metaTitle": "実績",
+    "metaDescription": "Mateus SouzaがReact・Next.js・TypeScript・AIで開発した個人プロダクトとクライアントサイト。",
     "title": "実績",
     "subtitle": "個人プロジェクトと業務での実績です。「AI」タグの付いたカードは、LLMをプロダクトに組み込んだものです。最初のセクションのカードを開くと、設計上の工夫と使用技術スタックの詳細を確認できます。",
     "personalTitle": "個人プロジェクト",
@@ -105,9 +112,15 @@
   },
   "resume": {
     "metaTitle": "経歴",
+    "metaDescription": "Mateus Souzaの履歴書：シニアWebデベロッパーとしての職歴、学歴、語学、スキル。PDFもダウンロードできます。",
     "downloadPdf": "PDFをダウンロード",
     "experience": "職務経歴",
     "education": "学歴",
     "languages": "言語"
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "description": "お探しのページは存在しないか、移動した可能性があります。",
+    "backHome": "ホームに戻る"
   }
 }

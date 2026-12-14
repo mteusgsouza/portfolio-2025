@@ -15,6 +15,7 @@ import {
 } from '@/static/projects'
 import Reveal from '@/components/reveal'
 import { trackSpotlight } from '@/lib/spotlight'
+import { track } from '@/lib/analytics'
 import { useLocale, useTranslations } from 'next-intl'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -41,6 +42,10 @@ function ProjectPreview({ project }: { project: LocalizedProject }) {
           onClick={() => {
             setActiveIndex(0)
             setLightboxOpen(true)
+            track('project_gallery_open', {
+              project: project.title,
+              image_count: gallery.length,
+            })
           }}
           className="group/preview relative block h-full w-full cursor-zoom-in"
           aria-label={t('viewScreenshotsAria', { title: project.title })}
@@ -193,6 +198,9 @@ function ProjectItem({
           {project.live && (
             <Link
               href={project.live}
+              data-track="project_link_click"
+              data-track-project={project.title}
+              data-track-link-type="live"
               target="_blank"
               rel="noopener noreferrer"
               className="text-accent hover:text-accent-hover group/link inline-flex items-center gap-2 text-sm font-medium transition-colors"
@@ -204,6 +212,9 @@ function ProjectItem({
           {project.github && (
             <Link
               href={project.github}
+              data-track="project_link_click"
+              data-track-project={project.title}
+              data-track-link-type="source"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-accent inline-flex items-center gap-2 text-sm font-medium text-white/70 transition-colors"

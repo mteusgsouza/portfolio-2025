@@ -6,7 +6,7 @@ import { trackSpotlight } from '@/lib/spotlight'
 import { localizeProject, projects } from '@/static/projects'
 import { useLocale, useTranslations } from 'next-intl'
 import Image from 'next/image'
-import Link from 'next/link'
+import { Link } from '@/i18n/navigation'
 
 /** Projects shown on the home, by `num`. */
 const FEATURED = ['01', '02', '04']

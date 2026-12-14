@@ -1,7 +1,7 @@
 'use client'
 import Reveal from '@/components/reveal'
 import { useTranslations } from 'next-intl'
-import Link from 'next/link'
+import { Link } from '@/i18n/navigation'
 import { BsArrowRight } from 'react-icons/bs'
 
 type HomeSectionHeaderProps = {

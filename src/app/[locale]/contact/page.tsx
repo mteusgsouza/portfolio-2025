@@ -1,15 +1,17 @@
 import FormContact from '@/components/form-contact'
+import { resolveLocale, type LocaleParams } from '@/i18n/page'
+import { pageMetadata } from '@/lib/site'
 import { Metadata } from 'next'
 import { getTranslations } from 'next-intl/server'
 
-export async function generateMetadata(): Promise<Metadata> {
+export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
+  const locale = await resolveLocale(params)
   const t = await getTranslations('contact')
-  return {
-    title: t('metaTitle'),
-  }
+  return pageMetadata(locale, '/contact', t('metaTitle'), t('metaDescription'))
 }
 
-async function ContatPage() {
+async function ContatPage({ params }: LocaleParams) {
+  await resolveLocale(params)
   const t = await getTranslations('contact')
   return (
     <section className="flex min-h-[80vh] flex-col justify-center py-12 xl:py-0">

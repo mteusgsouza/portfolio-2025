@@ -4,7 +4,7 @@ import Reveal from '@/components/reveal'
 import { Button } from '@/components/ui/button'
 import { trackSpotlight } from '@/lib/spotlight'
 import { useTranslations } from 'next-intl'
-import Link from 'next/link'
+import { Link } from '@/i18n/navigation'
 import { BsArrowRight, BsEnvelope, BsWhatsapp } from 'react-icons/bs'
 
 /** Contact call to action. A column of HomeClosing. */

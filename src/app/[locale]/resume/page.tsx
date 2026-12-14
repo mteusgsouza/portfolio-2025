@@ -2,7 +2,6 @@ import { Button } from '@/components/ui/button'
 import Reveal from '@/components/reveal'
 import Skills from '@/components/skills'
 import { Furigana } from '@/components/furigana'
-import { isLocale, defaultLocale } from '@/i18n/locale'
 import {
   education,
   experience,
@@ -12,21 +11,21 @@ import {
   localizeProfile,
 } from '@/static/resume'
 import { cvHref } from '@/lib/cv-href'
+import { resolveLocale, type LocaleParams } from '@/i18n/page'
+import { pageMetadata } from '@/lib/site'
 import { Metadata } from 'next'
-import { getLocale, getTranslations } from 'next-intl/server'
+import { getTranslations } from 'next-intl/server'
 import { FiDownload } from 'react-icons/fi'
 
-export async function generateMetadata(): Promise<Metadata> {
+export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
+  const locale = await resolveLocale(params)
   const t = await getTranslations('resume')
-  return {
-    title: t('metaTitle'),
-  }
+  return pageMetadata(locale, '/resume', t('metaTitle'), t('metaDescription'))
 }
 
-async function ResumePage() {
+async function ResumePage({ params }: LocaleParams) {
+  const locale = await resolveLocale(params)
   const t = await getTranslations('resume')
-  const rawLocale = await getLocale()
-  const locale = isLocale(rawLocale) ? rawLocale : defaultLocale
   const profile = localizeProfile(locale)
 
   return (

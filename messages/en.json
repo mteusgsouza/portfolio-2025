@@ -1,4 +1,8 @@
 {
+  "meta": {
+    "title": "Mateus Souza | Senior Web Developer (React, Next.js, TypeScript)",
+    "description": "Portfolio of Mateus Souza, senior web developer specialized in React, Next.js and TypeScript, building fast products with AI features such as assisted search and RAG."
+  },
   "nav": {
     "home": "home",
     "services": "services",
@@ -42,6 +46,7 @@
   },
   "contact": {
     "metaTitle": "Contact",
+    "metaDescription": "Get in touch with Mateus Souza for projects, freelance work or job opportunities, by form, email or WhatsApp.",
     "title": "Contact",
     "viaEmail": "You can reach me by email:",
     "viaPhone": "Or by phone:"
@@ -65,6 +70,7 @@
   },
   "services": {
     "metaTitle": "Services",
+    "metaDescription": "Web development services: websites, web apps, front-end with React and Next.js, and AI integration into products.",
     "title": "Services",
     "subtitle": "From prototype to production: front-end, mobile and built-in AI, with the tools I use every day.",
     "ctaEyebrow": "Let's talk",
@@ -74,6 +80,7 @@
   },
   "work": {
     "metaTitle": "Work",
+    "metaDescription": "Personal products and client websites built by Mateus Souza with React, Next.js, TypeScript and AI.",
     "title": "Work",
     "subtitle": "Personal projects and professional work. Cards tagged AI have an LLM built into the product. Expand the cards in the first section to see the engineering decisions behind each one and the full tech stack.",
     "personalTitle": "Personal projects",
@@ -105,9 +112,15 @@
   },
   "resume": {
     "metaTitle": "Resume",
+    "metaDescription": "Resume of Mateus Souza: experience, education, languages and skills as a senior web developer. Download the PDF.",
     "downloadPdf": "Download PDF",
     "experience": "Experience",
     "education": "Education",
     "languages": "Languages"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has moved.",
+    "backHome": "Back to home"
   }
 }

@@ -3,7 +3,7 @@
 import { cn } from '@/lib/utils'
 import { links } from '@/static/menu-links'
 import { useTranslations } from 'next-intl'
-import Link from 'next/link'
+import { Link } from '@/i18n/navigation'
 import { useState } from 'react'
 import { CiMenuFries } from 'react-icons/ci'
 import {
@@ -22,14 +22,14 @@ function MobileNav() {
       <SheetTrigger className="flex items-center justify-center">
         <CiMenuFries className="text-accent text-3xl" />
       </SheetTrigger>
-      <SheetContent>
+      <SheetContent data-track-location="mobile_nav">
         <SheetHeader>
           <SheetTitle className="mt-32 mb-40 text-center text-2xl">
             <Link href="/" onClick={() => setOpen(false)}>
-              <h1 className="font-semibold">
+              <span className="font-semibold">
                 Mateus
                 <span className="text-accent">.</span>
-              </h1>
+              </span>
             </Link>
           </SheetTitle>
         </SheetHeader>

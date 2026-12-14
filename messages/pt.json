@@ -1,4 +1,8 @@
 {
+  "meta": {
+    "title": "Mateus Souza | Desenvolvedor Web Sênior (React, Next.js, TypeScript)",
+    "description": "Portfólio de Mateus Souza, desenvolvedor web sênior especializado em React, Next.js e TypeScript, criando produtos rápidos com IA, como busca assistida e RAG."
+  },
   "nav": {
     "home": "início",
     "services": "serviços",
@@ -42,6 +46,7 @@
   },
   "contact": {
     "metaTitle": "Contato",
+    "metaDescription": "Fale com Mateus Souza sobre projetos, freelas ou vagas, pelo formulário, e-mail ou WhatsApp.",
     "title": "Contato",
     "viaEmail": "Você pode entrar em contato comigo através do email:",
     "viaPhone": "Ou através do meu telefone:"
@@ -65,6 +70,7 @@
   },
   "services": {
     "metaTitle": "Serviços",
+    "metaDescription": "Serviços de desenvolvimento web: sites, aplicações web, front-end com React e Next.js e integração de IA em produtos.",
     "title": "Serviços",
     "subtitle": "Do protótipo ao produto em produção: front-end, mobile e IA integrada, com as ferramentas que uso no dia a dia.",
     "ctaEyebrow": "Vamos conversar",
@@ -74,6 +80,7 @@
   },
   "work": {
     "metaTitle": "Projetos",
+    "metaDescription": "Produtos próprios e sites para clientes desenvolvidos por Mateus Souza com React, Next.js, TypeScript e IA.",
     "title": "Projetos",
     "subtitle": "Projetos pessoais e trabalho profissional. Os cards marcados com IA têm LLM integrado ao produto. Expanda os cards da primeira seção para ver as decisões técnicas por trás de cada um e o stack completo.",
     "personalTitle": "Projetos pessoais",
@@ -105,9 +112,15 @@
   },
   "resume": {
     "metaTitle": "Currículo",
+    "metaDescription": "Currículo de Mateus Souza: experiência, formação, idiomas e habilidades como desenvolvedor web sênior. Baixe o PDF.",
     "downloadPdf": "Baixar PDF",
     "experience": "Experiência",
     "education": "Formação",
     "languages": "Idiomas"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "A página que você procura não existe ou mudou de endereço.",
+    "backHome": "Voltar ao início"
   }
 }
