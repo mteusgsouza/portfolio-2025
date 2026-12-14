@@ -87,9 +87,6 @@ export async function generateMetadata({ params }: LocaleParams): Promise<Metada
         'max-video-preview': -1,
       },
     },
-    verification: {
-      google: process.env.GOOGLE_SITE_VERIFICATION,
-    },
     referrer: 'origin-when-cross-origin',
     formatDetection: { telephone: false },
   }
