@@ -1,4 +1,5 @@
 import { Button } from '@/components/ui/button'
+import Reveal from '@/components/reveal'
 import Skills from '@/components/skills'
 import { Furigana } from '@/components/furigana'
 import { isLocale, defaultLocale } from '@/i18n/locale'
@@ -76,7 +77,12 @@ async function ResumePage() {
               {experience.map((entry, index) => {
                 const item = localizeEntry(entry, locale)
                 return (
-                  <div key={index}>
+                  <Reveal
+                    key={index}
+                    delay={Math.min(index, 3) * 0.08}
+                    className="border-accent/40 hover:border-accent relative border-l pl-6 transition-colors duration-300"
+                  >
+                    <span className="bg-accent absolute top-2 -left-[5px] h-2.5 w-2.5 rounded-full shadow-[0_0_12px_var(--accent)]" />
                     <h3 className="text-lg font-semibold">{item.title}</h3>
                     <p className="text-accent mb-2 text-sm">
                       {item.place} • {item.period}
@@ -86,7 +92,7 @@ async function ResumePage() {
                         <li key={bulletIndex}>{bullet}</li>
                       ))}
                     </ul>
-                  </div>
+                  </Reveal>
                 )
               })}
             </div>
@@ -99,7 +105,12 @@ async function ResumePage() {
               {education.map((entry, index) => {
                 const item = localizeEntry(entry, locale)
                 return (
-                  <div key={index}>
+                  <Reveal
+                    key={index}
+                    delay={Math.min(index, 3) * 0.08}
+                    className="border-accent/40 hover:border-accent relative border-l pl-6 transition-colors duration-300"
+                  >
+                    <span className="bg-accent absolute top-2 -left-[5px] h-2.5 w-2.5 rounded-full shadow-[0_0_12px_var(--accent)]" />
                     <h3 className="text-lg font-semibold">{item.title}</h3>
                     <p className="text-accent mb-2 text-sm">
                       {item.place} • {item.period}
@@ -109,7 +120,7 @@ async function ResumePage() {
                         <li key={bulletIndex}>{bullet}</li>
                       ))}
                     </ul>
-                  </div>
+                  </Reveal>
                 )
               })}
             </div>

@@ -46,6 +46,12 @@ export default async function RootLayout({
             enableSystem
             disableTransitionOnChange
           >
+            <div aria-hidden className="backdrop">
+              <div className="backdrop-grid" />
+              <div className="backdrop-glow -top-40 right-[-10rem] h-[32rem] w-[32rem] opacity-[0.12]" />
+              <div className="backdrop-glow top-1/2 -left-60 h-[28rem] w-[28rem] opacity-[0.06]" />
+              <div className="backdrop-noise" />
+            </div>
             <Header />
             <CurtainTransition />
             {children}

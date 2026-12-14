@@ -1,5 +1,9 @@
 import Photo from '@/components/photo';
 import Skills from '@/components/skills';
+import HomeServices from '@/components/home-services';
+import HomeProjects from '@/components/home-projects';
+import HomeResume from '@/components/home-resume';
+import HomeContact from '@/components/home-contact';
 import Social from '@/components/social';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -43,7 +47,7 @@ export default async function Home() {
               </a>
               <div className='mb-8 xl:mb-0'>
                 <div className={cn('flex gap-6',
-                  '[&_a]:w-9 [&_a]:h-9 [&_a]:border [&_a]:border-accent [&_a]:rounded-full [&_a]:flex [&_a]:justify-center [&_a]:items-center [&_a]:text-accent [&_a]:text-base [&_a]:hover:bg-accent [&_a]:hover:text-primary [&_a]:hover:transiion-all [&_a]:duration-500'
+                  '[&_a]:w-9 [&_a]:h-9 [&_a]:border [&_a]:border-accent [&_a]:rounded-full [&_a]:flex [&_a]:justify-center [&_a]:items-center [&_a]:text-accent [&_a]:text-base [&_a]:hover:bg-accent [&_a]:hover:text-primary [&_a]:transition-all [&_a]:duration-500'
                 )}>
                   <Social />
                 </div>
@@ -58,6 +62,10 @@ export default async function Home() {
       <div className="xl:pb-20">
         <Skills />
       </div>
+      <HomeServices />
+      <HomeProjects />
+      <HomeResume />
+      <HomeContact />
       {/* <Stats /> */}
       {/* <ModeToggle/> */}
     </div>

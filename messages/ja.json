@@ -15,6 +15,19 @@
     "intro": "実務経験{years}年のエンジニアです。React、Next.js、TypeScriptによるフロントエンドを軸に、個人プロジェクトではフルスタックで開発し、AIアシスト検索やRAGを使ったチューターなど、AIをプロダクトに組み込んでいます。",
     "downloadCv": "履歴書をダウンロード"
   },
+  "homePreview": {
+    "servicesTitle": "できること",
+    "servicesMore": "すべてのサービスを見る",
+    "workTitle": "注目のプロジェクト",
+    "workMore": "すべての実績を見る",
+    "resumeTitle": "経歴",
+    "yearsLabel": "年の実務経験",
+    "currentLabel": "現在",
+    "resumeMore": "経歴をすべて見る",
+    "contactTitle": "一緒にお仕事しませんか",
+    "contactText": "作りたいプロダクトがある方や、AIを導入したい方は、お気軽にご連絡ください。",
+    "contactMore": "お問い合わせへ"
+  },
   "skills": {
     "title": "スキル"
   },
@@ -45,7 +58,13 @@
     "errorDescription": "しばらくしてから再度お試しいただくか、mteus.g.souza@gmail.com まで直接ご連絡ください。"
   },
   "services": {
-    "metaTitle": "サービス"
+    "metaTitle": "サービス",
+    "title": "サービス",
+    "subtitle": "プロトタイプから本番運用まで。フロントエンド、モバイル、AIの組み込みを、普段から使っているツールで提供します。",
+    "ctaEyebrow": "お気軽にご相談ください",
+    "ctaTitle": "作りたいものはありますか？",
+    "ctaText": "必要なことを教えていただければ、どう作るかのご提案をお返しします。",
+    "ctaButton": "お問い合わせ"
   },
   "work": {
     "metaTitle": "実績",

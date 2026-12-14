@@ -7,7 +7,8 @@ import {
   localizeClientProject,
   type LocalizedClientProject,
 } from '@/static/client-projects'
-import { motion } from 'framer-motion'
+import Reveal from '@/components/reveal'
+import { trackSpotlight } from '@/lib/spotlight'
 import { useLocale, useTranslations } from 'next-intl'
 import Link from 'next/link'
 import { BsArrowUpRight } from 'react-icons/bs'
@@ -23,25 +24,17 @@ function ClientCard({
   const { name, url, stack, tags, featured, description } = project
 
   return (
-    <motion.div
+    <Reveal
       className={cn(featured && 'sm:col-span-2 xl:col-span-3')}
-      initial={{ opacity: 0, y: 20 }}
-      animate={{
-        opacity: 1,
-        y: 0,
-        transition: {
-          delay: 1.5 + index * 0.05,
-          duration: 0.4,
-          ease: 'easeInOut',
-        },
-      }}
+      delay={(index % 3) * 0.08}
     >
       <Link
         href={url}
         target="_blank"
         rel="noopener noreferrer"
+        onMouseMove={trackSpotlight}
         className={cn(
-          'group hover:border-accent/60 relative flex h-full flex-col rounded-xl border border-white/10 bg-white/[0.03] p-5 transition-colors duration-300 hover:bg-white/[0.06]',
+          'spotlight group hover:border-accent/30 relative flex h-full flex-col rounded-xl border border-white/10 bg-white/[0.03] p-5 transition-colors duration-300 hover:bg-white/[0.06]',
           featured && 'xl:flex-row xl:items-center xl:justify-between xl:gap-10'
         )}
       >
@@ -84,7 +77,7 @@ function ClientCard({
           ))}
         </div>
       </Link>
-    </motion.div>
+    </Reveal>
   )
 }
 

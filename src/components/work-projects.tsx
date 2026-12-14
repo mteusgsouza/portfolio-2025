@@ -13,7 +13,8 @@ import {
   projects,
   type LocalizedProject,
 } from '@/static/projects'
-import { motion } from 'framer-motion'
+import Reveal from '@/components/reveal'
+import { trackSpotlight } from '@/lib/spotlight'
 import { useLocale, useTranslations } from 'next-intl'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -112,18 +113,10 @@ function ProjectItem({
   )
 
   return (
-    <motion.article
-      initial={{ opacity: 0, y: 30 }}
-      animate={{
-        opacity: 1,
-        y: 0,
-        transition: {
-          delay: 1 + index * 0.15,
-          duration: 0.4,
-          ease: 'easeInOut',
-        },
-      }}
-      className="group hover:border-accent/60 grid grid-cols-1 gap-8 rounded-xl border border-white/10 bg-white/[0.03] p-6 transition-colors duration-500 xl:grid-cols-5 xl:gap-10 xl:p-8"
+    <Reveal delay={index === 0 ? 0 : 0.05}>
+    <article
+      onMouseMove={trackSpotlight}
+      className="spotlight group hover:border-accent/30 grid grid-cols-1 gap-8 rounded-xl border border-white/10 bg-white/[0.03] p-6 transition-colors duration-500 xl:grid-cols-5 xl:gap-10 xl:p-8"
     >
       <div className="xl:col-span-2">
         <ProjectPreview project={project} />
@@ -221,7 +214,8 @@ function ProjectItem({
           )}
         </div>
       </div>
-    </motion.article>
+    </article>
+    </Reveal>
   )
 }
 

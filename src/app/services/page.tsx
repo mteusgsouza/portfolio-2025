@@ -9,10 +9,16 @@ export async function generateMetadata(): Promise<Metadata> {
   }
 }
 
-function ServicesPage() {
+async function ServicesPage() {
+  const t = await getTranslations('services')
   return (
-    <section className="flex min-h-[80vh] flex-col justify-center py-12 xl:py-0">
+    <section className="flex min-h-[80vh] flex-col justify-center pt-12 pb-20 xl:pt-0 xl:pb-32">
       <div className="container">
+        <h1 className="mb-5 text-center text-3xl font-bold">{t('title')}</h1>
+        <div className="mx-auto mb-8 w-20 border-b border-white/50"></div>
+        <p className="mx-auto mb-12 max-w-2xl text-center text-white/80">
+          {t('subtitle')}
+        </p>
         <ServicesList />
       </div>
     </section>

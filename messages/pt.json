@@ -15,6 +15,19 @@
     "intro": "Sou desenvolvedor com {years} anos de experiência profissional, focado em front-end com React, Next.js e TypeScript e atuando full-stack nos meus projetos, onde também integro IA ao produto, como busca assistida e tutores com RAG.",
     "downloadCv": "Baixar currículo"
   },
+  "homePreview": {
+    "servicesTitle": "O que eu faço",
+    "servicesMore": "Ver todos os serviços",
+    "workTitle": "Projetos em destaque",
+    "workMore": "Ver todos os projetos",
+    "resumeTitle": "Experiência",
+    "yearsLabel": "anos de experiência",
+    "currentLabel": "Atualmente",
+    "resumeMore": "Ver currículo completo",
+    "contactTitle": "Vamos trabalhar juntos",
+    "contactText": "Tem um projeto em mente ou quer levar IA para o seu produto? Me mande uma mensagem.",
+    "contactMore": "Ir para o contato"
+  },
   "skills": {
     "title": "Habilidades"
   },
@@ -45,7 +58,13 @@
     "errorDescription": "Tente de novo em alguns instantes ou me escreva direto em mteus.g.souza@gmail.com."
   },
   "services": {
-    "metaTitle": "Serviços"
+    "metaTitle": "Serviços",
+    "title": "Serviços",
+    "subtitle": "Do protótipo ao produto em produção: front-end, mobile e IA integrada, com as ferramentas que uso no dia a dia.",
+    "ctaEyebrow": "Vamos conversar",
+    "ctaTitle": "Tem um projeto em mente?",
+    "ctaText": "Me conte o que você precisa e eu respondo com uma proposta de como construir.",
+    "ctaButton": "Entrar em contato"
   },
   "work": {
     "metaTitle": "Projetos",

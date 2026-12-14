@@ -15,6 +15,19 @@
     "intro": "I'm a developer with {years} years of professional experience, focused on front-end with React, Next.js and TypeScript and working full-stack on my own projects, where I also build AI into the product, such as assisted search and RAG-based tutors.",
     "downloadCv": "Download CV"
   },
+  "homePreview": {
+    "servicesTitle": "What I do",
+    "servicesMore": "See all services",
+    "workTitle": "Featured projects",
+    "workMore": "See all projects",
+    "resumeTitle": "Experience",
+    "yearsLabel": "years of experience",
+    "currentLabel": "Currently",
+    "resumeMore": "See full resume",
+    "contactTitle": "Let's work together",
+    "contactText": "Have a project in mind or want to bring AI into your product? Send me a message.",
+    "contactMore": "Go to contact"
+  },
   "skills": {
     "title": "Skills"
   },
@@ -45,7 +58,13 @@
     "errorDescription": "Please try again in a moment, or email me directly at mteus.g.souza@gmail.com."
   },
   "services": {
-    "metaTitle": "Services"
+    "metaTitle": "Services",
+    "title": "Services",
+    "subtitle": "From prototype to production: front-end, mobile and built-in AI, with the tools I use every day.",
+    "ctaEyebrow": "Let's talk",
+    "ctaTitle": "Have a project in mind?",
+    "ctaText": "Tell me what you need and I'll get back to you with a plan to build it.",
+    "ctaButton": "Get in touch"
   },
   "work": {
     "metaTitle": "Work",

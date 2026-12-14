@@ -1,4 +1,12 @@
 import type { Locale } from '@/i18n/locale'
+import type { IconType } from 'react-icons'
+import {
+  FiCode,
+  FiCpu,
+  FiLayout,
+  FiSearch,
+  FiSmartphone,
+} from 'react-icons/fi'
 
 type ServiceTranslation = {
   title: string
@@ -8,6 +16,11 @@ type ServiceTranslation = {
 export type Service = {
   num: string
   link: string
+  icon: IconType
+  /** Main tools used to deliver the service, shown as badges. */
+  stack: string[]
+  /** Flags the service as AI work, to reuse the AI tag from the project cards. */
+  ai?: boolean
   translations: Record<Locale, ServiceTranslation>
 }
 
@@ -15,6 +28,8 @@ export const services: Service[] = [
   {
     num: '01',
     link: '',
+    icon: FiCode,
+    stack: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS'],
     translations: {
       en: {
         title: 'Web Development',
@@ -36,6 +51,8 @@ export const services: Service[] = [
   {
     num: '02',
     link: '',
+    icon: FiSmartphone,
+    stack: ['React Native', 'Expo', 'TypeScript'],
     translations: {
       en: {
         title: 'Mobile Development',
@@ -57,6 +74,9 @@ export const services: Service[] = [
   {
     num: '03',
     link: '',
+    icon: FiCpu,
+    ai: true,
+    stack: ['Claude API', 'LLM / RAG', 'pgvector'],
     translations: {
       en: {
         title: 'AI Integration',
@@ -78,6 +98,8 @@ export const services: Service[] = [
   {
     num: '04',
     link: '',
+    icon: FiLayout,
+    stack: ['shadcn/ui', 'Tailwind CSS', 'Framer Motion'],
     translations: {
       en: {
         title: 'UI/UX Design',
@@ -99,6 +121,8 @@ export const services: Service[] = [
   {
     num: '05',
     link: '',
+    icon: FiSearch,
+    stack: ['Next.js', 'SSR / SSG', 'Metadata'],
     translations: {
       en: {
         title: 'SEO Optimization',
