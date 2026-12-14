@@ -32,13 +32,16 @@ export function HomeSeeMore({
     >
       {shortLabel ? (
         <>
-          <span className="sm:hidden">{shortLabel}</span>
-          <span className="hidden sm:inline">{label}</span>
+          {/* Short text is visual only; the full label stays readable to screen readers. */}
+          <span aria-hidden className="sm:hidden">
+            {shortLabel}
+          </span>
+          <span className="sr-only sm:not-sr-only">{label}</span>
         </>
       ) : (
         label
       )}
-      <BsArrowRight className="transition-transform duration-300 group-hover/more:translate-x-1" />
+      <BsArrowRight aria-hidden className="transition-transform duration-300 group-hover/more:translate-x-1" />
     </Link>
   )
 }

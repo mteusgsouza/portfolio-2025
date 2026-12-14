@@ -168,7 +168,7 @@ export default async function LocaleLayout({
             </div>
             <Header />
             <CurtainTransition />
-            {children}
+            <main id="main">{children}</main>
             <Footer />
             <Toaster />
           </ThemeProvider>

@@ -16,11 +16,12 @@ import {
 
 function MobileNav() {
   const t = useTranslations('nav')
+  const tHeader = useTranslations('header')
   const [open, setOpen] = useState(false)
   return (
     <Sheet open={open} onOpenChange={setOpen}>
-      <SheetTrigger className="flex items-center justify-center">
-        <CiMenuFries className="text-accent text-3xl" />
+      <SheetTrigger className="flex items-center justify-center" aria-label={tHeader('openMenu')}>
+        <CiMenuFries aria-hidden className="text-accent text-3xl" />
       </SheetTrigger>
       <SheetContent data-track-location="mobile_nav">
         <SheetHeader>
