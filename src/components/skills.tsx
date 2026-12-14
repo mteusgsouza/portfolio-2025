@@ -2,48 +2,38 @@
 import { motion } from 'framer-motion'
 import { useTranslations } from 'next-intl'
 import { Badge } from './ui/badge'
-
-export const skillsData = [
-  'TypeScript',
-  'React',
-  'Next.js',
-  'React Native',
-  'Expo',
-  'Tailwind CSS',
-  'shadcn/ui',
-  'Node.js',
-  'NestJS',
-  'Prisma',
-  'PostgreSQL',
-  'Zod',
-  'Playwright',
-  'Docker',
-] as const
-
+import { skillsData } from '@/static/skills'
 
 function Skills() {
   const t = useTranslations('skills')
   return (
-    <section className='pt-4 pb-12 xl:py-0'>
+    <section className="pt-4 pb-12 xl:py-0">
       <motion.div
         initial={{ opacity: 0 }}
         animate={{
           opacity: 1,
-          transition: { delay: 2.4, duration: 0.4, ease: 'easeInOut' }
+          transition: { delay: 2.4, duration: 0.4, ease: 'easeInOut' },
         }}
-        className="container mx-auto">
-        <h2 className='text-3xl font-bold mb-5 text-center'>{t('title')}</h2>
-        <div className='border-b border-white/50 w-20 mx-auto mb-8'></div>
-        <div className="flex flex-wrap gap-1.5 xl:gap-4 mx-auto justify-center">
+        className="container mx-auto"
+      >
+        <h2 className="mb-5 text-center text-3xl font-bold">{t('title')}</h2>
+        <div className="mx-auto mb-8 w-20 border-b border-white/50"></div>
+        <div className="mx-auto flex flex-wrap justify-center gap-1.5 xl:gap-4">
           {skillsData.map((skill, index) => (
-            <motion.div key={index}
+            <motion.div
+              key={index}
               initial={{ opacity: 0, y: 20 }}
               animate={{
-                opacity: 1, y: 0,
-                transition: { delay: 2.6 + (index + 1) * 0.1, duration: 0.4, ease: 'easeInOut' }
+                opacity: 1,
+                y: 0,
+                transition: {
+                  delay: 2.6 + (index + 1) * 0.1,
+                  duration: 0.4,
+                  ease: 'easeInOut',
+                },
               }}
             >
-              <Badge className='text-base xl:text-lg'>{skill}</Badge>
+              <Badge className="text-base xl:text-lg">{skill}</Badge>
             </motion.div>
           ))}
         </div>

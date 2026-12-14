@@ -10,9 +10,9 @@
     "hireMe": "Hire me"
   },
   "home": {
-    "role": "Front-end Developer",
+    "role": "Senior Web Developer",
     "greeting": "Hello, I'm",
-    "intro": "I'm a front-end developer with {years} years of professional experience. I specialize in building websites and web applications with modern technologies like React, Next.js, and Tailwind CSS.",
+    "intro": "I'm a developer with {years} years of professional experience, focused on front-end with React, Next.js and TypeScript and working full-stack on my own projects, where I also build AI into the product, such as assisted search and RAG-based tutors.",
     "downloadCv": "Download CV"
   },
   "skills": {
@@ -50,7 +50,7 @@
   "work": {
     "metaTitle": "Work",
     "title": "Work",
-    "subtitle": "Personal projects and professional work. Expand the cards in the first section to see the engineering decisions behind each one and the full tech stack.",
+    "subtitle": "Personal projects and professional work. Cards tagged AI have an LLM built into the product. Expand the cards in the first section to see the engineering decisions behind each one and the full tech stack.",
     "personalTitle": "Personal projects",
     "personalIntro": "Projects I built from scratch, front to back, with the source code open on GitHub.",
     "personalProject": "Personal project",
@@ -75,7 +75,8 @@
     "viewScreenshotsAria": "View {title} screenshots",
     "close": "Close",
     "previousImage": "Previous image",
-    "nextImage": "Next image"
+    "nextImage": "Next image",
+    "aiTag": "AI"
   },
   "resume": {
     "metaTitle": "Resume",

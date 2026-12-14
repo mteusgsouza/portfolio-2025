@@ -29,21 +29,24 @@ export function localizeLanguage(language: LanguageItem, locale: Locale) {
   return language.translations[locale]
 }
 
-export const profileTranslations: Record<Locale, { role: string; summary: string }> = {
+export const profileTranslations: Record<
+  Locale,
+  { role: string; summary: string }
+> = {
   en: {
     role: 'Senior Web Developer',
     summary:
-      'Front-end developer with over {years} years of experience building modern, responsive interfaces. Specialized in React.js, Next.js and TypeScript, with extensive experience in styling tools like Tailwind CSS and MUI. Passionate about creating intuitive, high-performance solutions that improve the user experience.',
+      'Senior Web Developer with over {years} years of experience, working full-stack with a strong front-end foundation in React, Next.js, React Native and TypeScript. On my personal projects I build from the database to the interface and integrate AI into the product: assisted search that answers only with real data, a RAG tutor over the material of each course, swappable LLM providers, cost control and protection against prompt injection.',
   },
   pt: {
     role: 'Desenvolvedor Web Sênior',
     summary:
-      'Desenvolvedor front-end com mais de {years} anos de experiência na construção de interfaces modernas e responsivas. Especializado em React.js, Next.js e TypeScript, com ampla experiência em ferramentas de estilização como Tailwind CSS e MUI. Apaixonado por criar soluções intuitivas e de alta performance que melhoram a experiência do usuário.',
+      'Desenvolvedor Web Sênior com mais de {years} anos de experiência, atuando full-stack com base forte em front-end (React, Next.js, React Native e TypeScript). Nos projetos pessoais, construo do banco à interface e integro IA ao produto: busca assistida que só responde com dados reais, tutor com RAG sobre o material de cada curso, provedores de LLM intercambiáveis, controle de custo e proteção contra injeção de prompt.',
   },
   ja: {
     role: 'シニアWebデベロッパー',
     summary:
-      'モダンでレスポンシブなインターフェース構築に{years}年以上携わってきたフロントエンドエンジニアです。React.js、Next.js、TypeScriptを専門とし、Tailwind CSSやMUIといったスタイリングツールにも豊富な経験があります。ユーザー体験を向上させる直感的で高性能なソリューションの構築に情熱を持っています。',
+      '{years}年以上の経験を持つシニアWebデベロッパーで、フルスタックで開発しながら、React、Next.js、React Native、TypeScriptによるフロントエンドを強みとしています。個人プロジェクトではデータベースからUIまで一貫して構築し、AIをプロダクトに組み込んでいます。実データだけで答えるAIアシスト検索、講座ごとの教材に対するRAGチューター、切り替え可能なLLMプロバイダー、コスト管理、プロンプトインジェクション対策などです。',
   },
 }
 
@@ -63,24 +66,33 @@ export const experience: ResumeEntry[] = [
         title: 'Senior Web Developer',
         period: 'Nov 2019 – present',
         bullets: [
-          'My first job as a developer, where I had my first contact with PHP and Xamarin.',
-          'After specializing in React, I led the adoption of the technology across several projects, including React Native apps and Next.js websites, always focused on improving the user experience.',
+          'I started here with PHP and Xamarin; after specializing in React, I led the adoption of the technology across several projects, including React Native apps and Next.js websites.',
+          'I build, maintain and migrate websites for sports confederations and federations, including rewrites from legacy PHP to Next.js, with a focus on usability and the mobile experience.',
+          'I also work on the back end of the SGE API (PHP/Yii2): I create the endpoints the front end needs, implement webhooks and model data.',
+          'I started and lead the Súmula Eletrônica on my own, a multitenant system for recording matches live with offline operation, from requirements gathering and project management to delivery.',
+          'I have been experimenting with AI in the development workflow and in possible integrations with the company systems.',
         ],
       },
       pt: {
         title: 'Desenvolvedor Web Sênior',
         period: 'Nov 2019 – atual',
         bullets: [
-          'Meu primeiro emprego como desenvolvedor, onde tive meu primeiro contato com PHP e Xamarin.',
-          'Após me especializar em React, liderei a adoção da tecnologia em diversos projetos, incluindo apps em React Native e sites em Next.js, sempre com foco em melhorar a experiência do usuário.',
+          'Comecei aqui com PHP e Xamarin; depois de me especializar em React, liderei a adoção da tecnologia em diversos projetos, incluindo apps em React Native e sites em Next.js.',
+          'Crio, mantenho e migro sites de confederações e federações esportivas, incluindo reescritas do PHP legado para Next.js, com foco em usabilidade e na experiência mobile.',
+          'Atuo também no back-end da API do SGE (PHP/Yii2): crio os endpoints de que o front precisa, implemento webhooks e faço modelagem de dados.',
+          'Iniciei e conduzo sozinho a Súmula Eletrônica, sistema multitenant de registro de partidas ao vivo com operação offline, do levantamento de requisitos e da gestão do projeto até a entrega.',
+          'Venho testando o uso de IA no fluxo de desenvolvimento e em possíveis integrações com os sistemas da empresa.',
         ],
       },
       ja: {
         title: 'シニアWebデベロッパー',
         period: '2019年11月 – 現在',
         bullets: [
-          '開発者としての最初の仕事で、PHPとXamarinに初めて触れました。',
-          'Reactを専門とするようになってからは、React NativeアプリやNext.jsサイトを含む複数のプロジェクトで技術導入を主導し、常にユーザー体験の向上を意識してきました。',
+          'PHPとXamarinからキャリアを始め、Reactを専門としてからは、React NativeアプリやNext.jsサイトを含む複数のプロジェクトで技術導入を主導してきました。',
+          'スポーツ連盟・協会のウェブサイトの新規構築、保守、移行を担当し、レガシーPHPからNext.jsへの書き直しも行っています。ユーザビリティとモバイルでの使いやすさを重視しています。',
+          'SGE API（PHP/Yii2）のバックエンドも担当し、フロントエンドに必要なエンドポイントの作成、Webhookの実装、データモデリングを行っています。',
+          'マルチテナント対応で、オフラインでも試合をリアルタイムに記録できる「Súmula Eletrônica」を自ら立ち上げ、要件定義とプロジェクト管理からリリースまで一人で進めています。',
+          '開発フローへのAI活用や、社内システムとの連携の可能性を検証しています。',
         ],
       },
     },

@@ -10,9 +10,9 @@
     "hireMe": "お仕事の依頼"
   },
   "home": {
-    "role": "フロントエンドエンジニア",
+    "role": "シニアWebデベロッパー",
     "greeting": "はじめまして",
-    "intro": "実務経験{years}年のフロントエンドエンジニアです。React、Next.js、Tailwind CSSなどの最新技術を用いたウェブサイトやウェブアプリケーションの構築を得意としています。",
+    "intro": "実務経験{years}年のエンジニアです。React、Next.js、TypeScriptによるフロントエンドを軸に、個人プロジェクトではフルスタックで開発し、AIアシスト検索やRAGを使ったチューターなど、AIをプロダクトに組み込んでいます。",
     "downloadCv": "履歴書をダウンロード"
   },
   "skills": {
@@ -50,7 +50,7 @@
   "work": {
     "metaTitle": "実績",
     "title": "実績",
-    "subtitle": "個人プロジェクトと業務での実績です。最初のセクションのカードを開くと、設計上の工夫と使用技術スタックの詳細を確認できます。",
+    "subtitle": "個人プロジェクトと業務での実績です。「AI」タグの付いたカードは、LLMをプロダクトに組み込んだものです。最初のセクションのカードを開くと、設計上の工夫と使用技術スタックの詳細を確認できます。",
     "personalTitle": "個人プロジェクト",
     "personalIntro": "フロントからバックまで、ゼロから構築したプロジェクト。ソースコードはGitHubで公開しています。",
     "personalProject": "個人プロジェクト",
@@ -75,7 +75,8 @@
     "viewScreenshotsAria": "{title}のスクリーンショットを見る",
     "close": "閉じる",
     "previousImage": "前の画像",
-    "nextImage": "次の画像"
+    "nextImage": "次の画像",
+    "aiTag": "AI"
   },
   "resume": {
     "metaTitle": "経歴",

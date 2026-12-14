@@ -59,6 +59,27 @@ export const services: Service[] = [
     link: '',
     translations: {
       en: {
+        title: 'AI Integration',
+        description:
+          'I integrate LLMs into existing products: assistants that answer only with your business data, semantic search and RAG over documents, with cost control and protection against prompt injection.',
+      },
+      pt: {
+        title: 'Integração de IA',
+        description:
+          'Integro LLMs a produtos existentes: assistentes que respondem só com os dados do seu negócio, busca semântica e RAG sobre documentos, com controle de custo e proteção contra injeção de prompt.',
+      },
+      ja: {
+        title: 'AI統合',
+        description:
+          '既存のプロダクトにLLMを組み込みます。自社のデータだけで答えるアシスタント、セマンティック検索、ドキュメントに対するRAGを、コスト管理とプロンプトインジェクション対策を含めて実装します。',
+      },
+    },
+  },
+  {
+    num: '04',
+    link: '',
+    translations: {
+      en: {
         title: 'UI/UX Design',
         description:
           'I like to design clean and modern user interfaces that are easy to use and visually appealing.',
@@ -76,7 +97,7 @@ export const services: Service[] = [
     },
   },
   {
-    num: '04',
+    num: '05',
     link: '',
     translations: {
       en: {

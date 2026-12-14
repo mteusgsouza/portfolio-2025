@@ -1,0 +1,20 @@
+/** Shown as badges on the home and resume pages, and in the generated CV PDF. */
+export const skillsData = [
+  'TypeScript',
+  'React',
+  'Next.js',
+  'React Native',
+  'Expo',
+  'Tailwind CSS',
+  'shadcn/ui',
+  'Node.js',
+  'NestJS',
+  'Prisma',
+  'PostgreSQL',
+  'Zod',
+  'LLM / RAG',
+  'pgvector',
+  'Claude API',
+  'Playwright',
+  'Docker',
+] as const

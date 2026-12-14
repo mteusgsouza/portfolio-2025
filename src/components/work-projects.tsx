@@ -22,6 +22,7 @@ import { BsArrowUpRight, BsCheck2, BsGithub, BsZoomIn } from 'react-icons/bs'
 
 function ProjectPreview({ project }: { project: LocalizedProject }) {
   const t = useTranslations('work')
+  const usesAi = project.stack.some((group) => group.label === 'IA')
   const [showImage, setShowImage] = useState(Boolean(project.image))
   const [lightboxOpen, setLightboxOpen] = useState(false)
   const [activeIndex, setActiveIndex] = useState(0)
@@ -68,8 +69,15 @@ function ProjectPreview({ project }: { project: LocalizedProject }) {
         </div>
       )}
       <div className="pointer-events-none absolute inset-x-4 top-4 flex flex-wrap items-start justify-between gap-2">
-        <span className="bg-primary/80 text-accent rounded-full border border-white/10 px-3 py-1 text-xs tracking-[0.125rem] uppercase backdrop-blur-sm">
-          {project.category}
+        <span className="flex flex-wrap gap-2">
+          <span className="bg-primary/80 text-accent rounded-full border border-white/10 px-3 py-1 text-xs tracking-[0.125rem] uppercase backdrop-blur-sm">
+            {project.category}
+          </span>
+          {usesAi && (
+            <span className="bg-accent text-primary rounded-full px-3 py-1 text-xs font-semibold tracking-[0.125rem] uppercase">
+              {t('aiTag')}
+            </span>
+          )}
         </span>
         <span className="bg-primary/80 rounded-full border border-white/10 px-3 py-1 text-xs tracking-[0.125rem] text-white/70 uppercase backdrop-blur-sm">
           {project.company ?? t('personalProject')}

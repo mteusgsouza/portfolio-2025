@@ -10,9 +10,9 @@
     "hireMe": "Contrate-me"
   },
   "home": {
-    "role": "Desenvolvedor Front-end",
+    "role": "Desenvolvedor Web Sênior",
     "greeting": "Olá, eu sou",
-    "intro": "Sou desenvolvedor front-end com {years} anos de experiência profissional. Sou especializado em criar sites e aplicações web com tecnologias modernas como React, Next.js e Tailwind CSS.",
+    "intro": "Sou desenvolvedor com {years} anos de experiência profissional, focado em front-end com React, Next.js e TypeScript e atuando full-stack nos meus projetos, onde também integro IA ao produto, como busca assistida e tutores com RAG.",
     "downloadCv": "Baixar currículo"
   },
   "skills": {
@@ -50,7 +50,7 @@
   "work": {
     "metaTitle": "Projetos",
     "title": "Projetos",
-    "subtitle": "Projetos pessoais e trabalho profissional. Expanda os cards da primeira seção para ver as decisões técnicas por trás de cada um e o stack completo.",
+    "subtitle": "Projetos pessoais e trabalho profissional. Os cards marcados com IA têm LLM integrado ao produto. Expanda os cards da primeira seção para ver as decisões técnicas por trás de cada um e o stack completo.",
     "personalTitle": "Projetos pessoais",
     "personalIntro": "Projetos que construí do zero, do front ao back, com o código aberto no GitHub.",
     "personalProject": "Projeto pessoal",
@@ -75,7 +75,8 @@
     "viewScreenshotsAria": "Ver capturas de tela de {title}",
     "close": "Fechar",
     "previousImage": "Imagem anterior",
-    "nextImage": "Próxima imagem"
+    "nextImage": "Próxima imagem",
+    "aiTag": "IA"
   },
   "resume": {
     "metaTitle": "Currículo",
