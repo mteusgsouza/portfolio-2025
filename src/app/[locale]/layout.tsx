@@ -167,8 +167,9 @@ export default async function LocaleLayout({
               <div className="backdrop-noise" />
             </div>
             <Header />
-            <CurtainTransition />
-            <main id="main">{children}</main>
+            <CurtainTransition>
+              <main id="main">{children}</main>
+            </CurtainTransition>
             <Footer />
             <Toaster />
           </ThemeProvider>

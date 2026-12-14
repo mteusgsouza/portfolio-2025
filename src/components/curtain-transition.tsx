@@ -3,11 +3,18 @@ import { links } from '@/static/menu-links'
 import { motion, useReducedMotion } from 'framer-motion'
 import { useTranslations } from 'next-intl'
 import { usePathname } from '@/i18n/navigation'
+import { createContext, useContext, useRef } from 'react'
 
 // Total time until the page is fully revealed. Page content delays
-// (photo, skills, services-list, work-projects, client-projects) start
-// around this value, so keep them in step if it changes.
+// (photo, Reveal) start around this value, so keep them in step if it changes.
 export const CURTAIN_DURATION = 1.05
+
+const CurtainContext = createContext(true)
+
+/** Seconds the curtain covers the current page: 0 when it was skipped. */
+export function useCurtainDelay() {
+  return useContext(CurtainContext) ? CURTAIN_DURATION : 0
+}
 
 const EASE = [0.76, 0, 0.24, 1] as const
 
@@ -92,14 +99,31 @@ function CurtainLabel({
   )
 }
 
-function CurtainTransition() {
+/**
+ * Plays the curtain on every page change. The first load of the home skips it,
+ * so the landing page paints right away; going back to the home later still
+ * plays it. Wraps the page so content can time its entrance via useCurtainDelay.
+ */
+function CurtainTransition({ children }: { children: React.ReactNode }) {
   const pathname = usePathname()
   const t = useTranslations('nav')
+  const initialPath = useRef(pathname)
+  const navigated = useRef(false)
+  if (pathname !== initialPath.current) navigated.current = true
+  const showCurtain = navigated.current || pathname !== '/'
+
   const link = links.find((l) =>
     l.path === '/' ? pathname === '/' : pathname.startsWith(l.path)
   )
 
-  return <Curtain key={pathname} label={link ? t(link.key) : undefined} />
+  return (
+    <CurtainContext.Provider value={showCurtain}>
+      {showCurtain && (
+        <Curtain key={pathname} label={link ? t(link.key) : undefined} />
+      )}
+      {children}
+    </CurtainContext.Provider>
+  )
 }
 
 export default CurtainTransition

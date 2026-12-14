@@ -1,5 +1,5 @@
 'use client'
-import { CURTAIN_DURATION } from '@/components/curtain-transition'
+import { useCurtainDelay } from '@/components/curtain-transition'
 import { motion, useInView, useReducedMotion } from 'framer-motion'
 import { useEffect, useRef, useState } from 'react'
 
@@ -14,13 +14,14 @@ type RevealProps = {
 
 /**
  * Fades and lifts its children in when they scroll into view, once.
- * Elements already on screen at page load wait for the curtain to lift,
- * so they don't animate hidden behind it.
+ * Elements already on screen at page load wait for the curtain to lift
+ * (when it plays), so they don't animate hidden behind it.
  */
 function Reveal({ children, className, delay = 0, y = 24 }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null)
   const inView = useInView(ref, { once: true, margin: '0px 0px -10% 0px' })
   const reduceMotion = useReducedMotion()
+  const curtainDelay = useCurtainDelay()
   const mountedAt = useRef(0)
   const [wait, setWait] = useState<number | null>(null)
 
@@ -31,8 +32,8 @@ function Reveal({ children, className, delay = 0, y = 24 }: RevealProps) {
   useEffect(() => {
     if (!inView) return
     const elapsed = (performance.now() - mountedAt.current) / 1000
-    setWait(Math.max(0, CURTAIN_DURATION - elapsed))
-  }, [inView])
+    setWait(Math.max(0, curtainDelay - elapsed))
+  }, [inView, curtainDelay])
 
   if (reduceMotion) {
     return <div className={className}>{children}</div>

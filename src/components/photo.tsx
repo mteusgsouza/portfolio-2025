@@ -1,15 +1,18 @@
 'use client'
 import { motion } from 'framer-motion'
 import Image from 'next/image'
+import { useCurtainDelay } from '@/components/curtain-transition'
 
 function Photo() {
+  // Without the curtain the photo shows right away instead of after it lifts.
+  const behindCurtain = useCurtainDelay() > 0
   return (
     <div className="relative h-full w-full">
       <motion.div
         initial={{ opacity: 0 }}
         animate={{
           opacity: 1,
-          transition: { delay: 0.6, duration: 0.4, ease: 'easeIn' },
+          transition: { delay: behindCurtain ? 0.6 : 0, duration: 0.4, ease: 'easeIn' },
         }}
       >
         {/* image */}
@@ -17,7 +20,7 @@ function Photo() {
           initial={{ opacity: 0 }}
           animate={{
             opacity: 1,
-            transition: { delay: 1, duration: 0.4, ease: 'easeInOut' },
+            transition: { delay: behindCurtain ? 1 : 0.1, duration: 0.4, ease: 'easeInOut' },
           }}
           className="absolute h-[11rem] w-[11rem] sm:h-[16rem] sm:w-[16rem] mix-blend-lighten xl:h-[28rem] xl:w-[28rem]"
         >
