@@ -1,3 +1,4 @@
+import GameHome from '@/components/game/game-home';
 import Photo from '@/components/photo';
 import HomeSkills from '@/components/home-skills';
 import HomeServices from '@/components/home-services';
@@ -19,7 +20,9 @@ export default async function Home({ params }: LocaleParams) {
   const isJa = locale === 'ja';
 
   return (
-    <div className="h-full">
+    <>
+    <GameHome />
+    <div className="classic-home h-full">
       <div className="container">
         <div className="flex flex-col xl:flex-row justify-between items-center xl:pt-8 xl:pb-20">
           <div className="text-center xl:text-left order-2 xl:order-none">
@@ -66,5 +69,6 @@ export default async function Home({ params }: LocaleParams) {
       {/* <Stats /> */}
       {/* <ModeToggle/> */}
     </div>
+    </>
   );
 }

@@ -2,6 +2,7 @@ import Analytics from '@/components/analytics'
 import Footer from '@/components/footer'
 import Header from '@/components/header'
 import CurtainTransition from '@/components/curtain-transition'
+import { ViewModeProvider, VIEW_MODE_SCRIPT } from '@/components/view-mode'
 import { ThemeProvider } from '@/components/theme-provider'
 import { Toaster } from '@/components/ui/sonner'
 import { generateLocaleParams, resolveLocale, type LocaleParams } from '@/i18n/page'
@@ -151,6 +152,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} suppressHydrationWarning>
       <body className={`${jetbrainsMono.variable}`}>
+        <script dangerouslySetInnerHTML={{ __html: VIEW_MODE_SCRIPT }} />
         <StructuredData description={t('description')} role={tHome('role')} />
         <NextIntlClientProvider messages={messages}>
           {gaId && <Analytics measurementId={gaId} />}
@@ -166,11 +168,13 @@ export default async function LocaleLayout({
               <div className="backdrop-glow top-1/2 -left-60 h-[28rem] w-[28rem] opacity-[0.06]" />
               <div className="backdrop-noise" />
             </div>
-            <Header />
-            <CurtainTransition>
-              <main id="main">{children}</main>
-            </CurtainTransition>
-            <Footer />
+            <ViewModeProvider>
+              <Header />
+              <CurtainTransition>
+                <main id="main">{children}</main>
+              </CurtainTransition>
+              <Footer />
+            </ViewModeProvider>
             <Toaster />
           </ThemeProvider>
         </NextIntlClientProvider>

@@ -3,6 +3,7 @@ import { Link } from '@/i18n/navigation';
 import Nav from './nav';
 import { Button } from './ui/button';
 import MobileNav from './ui/mobile-nav';
+import ViewModeToggle from './view-mode-toggle';
 
 async function Header() {
   const t = await getTranslations('header');
@@ -15,6 +16,7 @@ async function Header() {
         </Link>
         <div className='hidden items-center gap-8 xl:flex'>
           <Nav />
+          <ViewModeToggle />
           <a
             data-track-location="header_hire_me"
             href="https://wa.me/5531971278536?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade."

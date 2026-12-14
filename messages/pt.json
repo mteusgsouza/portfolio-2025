@@ -12,7 +12,7 @@
   },
   "header": {
     "openMenu": "Abrir menu",
-    "hireMe": "Contrate-me"
+    "hireMe": "Fale comigo"
   },
   "home": {
     "role": "Desenvolvedor Web Sênior",
@@ -123,5 +123,59 @@
     "title": "Página não encontrada",
     "description": "A página que você procura não existe ou mudou de endereço.",
     "backHome": "Voltar ao início"
+  },
+  "game": {
+    "toggleGame": "modo jogo",
+    "toggleClassic": "versão padrão",
+    "loading": "carregando sistema",
+    "areaLabel": "Modo jogo: atire nos blocos para revelar o portfólio",
+    "systemReady": "sistema pronto",
+    "start": "clique para iniciar",
+    "controlMove": "mover a nave",
+    "controlFire": "atirar",
+    "controlPause": "pausar",
+    "controlSound": "som",
+    "preferClassic": "Prefere a versão padrão?",
+    "wave": "onda",
+    "waves": {
+      "identity": "identidade",
+      "skills": "habilidades",
+      "services": "serviços",
+      "projects": "projetos",
+      "resume": "currículo",
+      "contact": "contato"
+    },
+    "next": "próximo",
+    "waveClear": "onda concluída",
+    "nextHint": "atire em PRÓXIMO para continuar",
+    "paused": "pausado",
+    "resume": "continuar",
+    "restart": "reiniciar",
+    "classic": "versão padrão",
+    "score": "pontos",
+    "shield": "escudo",
+    "time": "tempo",
+    "soundOn": "Ligar som",
+    "soundOff": "Desligar som",
+    "pause": "Pausar",
+    "down": "nave abatida, restaurando escudo",
+    "complete": "missão concluída",
+    "accuracy": "precisão",
+    "enemies": "inimigos",
+    "deaths": "quedas",
+    "playAgain": "jogar de novo",
+    "items": "{count} itens",
+    "bossHint": "derrube o bloco final",
+    "access": "acessar",
+    "accessHint": "leve a nave até um card revelado e pare ali (ou clique) para acessar",
+    "archive": "arquivo",
+    "close": "fechar",
+    "ctaTitle": "Gostou do que viu?",
+    "ctaTitleAccent": "Vamos construir algo juntos.",
+    "ctaText": "Se você tem um projeto em mente, uma vaga para preencher ou quer levar IA para o seu produto, me chama. Eu respondo com uma ideia de como construir.",
+    "ctaWhatsapp": "Conversar no WhatsApp",
+    "ctaEmail": "Mandar um e-mail",
+    "ctaPage": "página de contato",
+    "missionReport": "relatório da missão"
   }
 }
