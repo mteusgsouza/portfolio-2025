@@ -4,7 +4,8 @@ import createNextIntlPlugin from 'next-intl/plugin';
 const withNextIntl = createNextIntlPlugin();
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // react-pdf ships its own font and layout engines; leave it out of the server bundle.
+  serverExternalPackages: ['@react-pdf/renderer'],
   experimental: {
     reactCompiler: true,
   }
