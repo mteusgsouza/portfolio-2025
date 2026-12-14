@@ -33,13 +33,16 @@
     "nameError": "お名前は2文字以上で入力してください。",
     "emailLabel": "メールアドレス",
     "emailPlaceholder": "taro@example.com",
-    "emailError": "メールアドレスは2文字以上で入力してください。",
+    "emailError": "有効なメールアドレスを入力してください。",
     "messageLabel": "メッセージ",
     "messagePlaceholder": "メッセージを入力してください",
     "messageError": "メッセージは2文字以上で入力してください。",
     "submit": "送信",
-    "success": "メッセージを送信しました!",
-    "error": "エラーが発生しました。"
+    "submitting": "送信中...",
+    "successTitle": "メッセージを送信しました",
+    "successDescription": "お問い合わせありがとうございます。近日中にご返信します。",
+    "errorTitle": "メッセージを送信できませんでした",
+    "errorDescription": "しばらくしてから再度お試しいただくか、mteus.g.souza@gmail.com まで直接ご連絡ください。"
   },
   "services": {
     "metaTitle": "サービス"

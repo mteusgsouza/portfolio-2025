@@ -33,13 +33,16 @@
     "nameError": "Name must be at least 2 characters.",
     "emailLabel": "Email",
     "emailPlaceholder": "johndoe@acme.com",
-    "emailError": "Email must be at least 2 characters.",
+    "emailError": "Please enter a valid email.",
     "messageLabel": "Message",
     "messagePlaceholder": "Type your message here",
     "messageError": "Message must be at least 2 characters.",
     "submit": "Submit",
-    "success": "Message sent successfully!",
-    "error": "Something went wrong."
+    "submitting": "Sending...",
+    "successTitle": "Message sent!",
+    "successDescription": "Thanks for reaching out. I'll get back to you soon.",
+    "errorTitle": "Couldn't send your message",
+    "errorDescription": "Please try again in a moment, or email me directly at mteus.g.souza@gmail.com."
   },
   "services": {
     "metaTitle": "Services"

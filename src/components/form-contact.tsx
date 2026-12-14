@@ -10,6 +10,7 @@ import {
 } from '@/components/ui/form'
 import { Input } from '@/components/ui/input'
 import { zodResolver } from '@hookform/resolvers/zod'
+import { Loader2 } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { useForm } from 'react-hook-form'
 import { toast } from 'sonner'
@@ -20,7 +21,7 @@ function useFormSchema() {
   const t = useTranslations('form')
   return z.object({
     name: z.string().min(2, { message: t('nameError') }),
-    email: z.string().min(2, { message: t('emailError') }),
+    email: z.string().email({ message: t('emailError') }),
     message: z.string().min(2, { message: t('messageError') }),
   })
 }
@@ -37,20 +38,27 @@ export default function FormContact() {
     },
   })
 
-  function onSubmit(values: z.infer<typeof formSchema>) {
-    fetch('/api/contact', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(values),
-    })
-      .then(() => {
-        toast(t('success'), { type: 'success' } as any)
-        form.reset()
+  async function onSubmit(values: z.infer<typeof formSchema>) {
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(values),
       })
-      .catch(() => {
-        toast(t('error'), { type: 'error' } as any)
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      toast.success(t('successTitle'), {
+        description: t('successDescription'),
       })
+      form.reset()
+    } catch {
+      toast.error(t('errorTitle'), {
+        description: t('errorDescription'),
+        duration: 12000,
+      })
+    }
   }
+
+  const isSubmitting = form.formState.isSubmitting
 
   return (
     <Form {...form}>
@@ -107,8 +115,9 @@ export default function FormContact() {
             </FormItem>
           )}
         />
-        <Button type="submit" className="mx-auto">
-          {t('submit')}
+        <Button type="submit" className="mx-auto" disabled={isSubmitting}>
+          {isSubmitting && <Loader2 className="animate-spin" />}
+          {isSubmitting ? t('submitting') : t('submit')}
         </Button>
       </form>
     </Form>

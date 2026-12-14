@@ -33,13 +33,16 @@
     "nameError": "O nome deve ter pelo menos 2 caracteres.",
     "emailLabel": "Email",
     "emailPlaceholder": "joao@exemplo.com",
-    "emailError": "O email deve ter pelo menos 2 caracteres.",
+    "emailError": "Informe um email válido.",
     "messageLabel": "Mensagem",
     "messagePlaceholder": "Digite sua mensagem aqui",
     "messageError": "A mensagem deve ter pelo menos 2 caracteres.",
     "submit": "Enviar",
-    "success": "Mensagem enviada com sucesso!",
-    "error": "Algo deu errado."
+    "submitting": "Enviando...",
+    "successTitle": "Mensagem enviada!",
+    "successDescription": "Obrigado pelo contato. Respondo em breve.",
+    "errorTitle": "Não foi possível enviar sua mensagem",
+    "errorDescription": "Tente de novo em alguns instantes ou me escreva direto em mteus.g.souza@gmail.com."
   },
   "services": {
     "metaTitle": "Serviços"
