@@ -30,7 +30,7 @@ function ClientCard({
         opacity: 1,
         y: 0,
         transition: {
-          delay: 2.9 + index * 0.05,
+          delay: 1.5 + index * 0.05,
           duration: 0.4,
           ease: 'easeInOut',
         },

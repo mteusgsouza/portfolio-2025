@@ -118,7 +118,7 @@ function ProjectItem({
         opacity: 1,
         y: 0,
         transition: {
-          delay: 2.4 + index * 0.15,
+          delay: 1 + index * 0.15,
           duration: 0.4,
           ease: 'easeInOut',
         },

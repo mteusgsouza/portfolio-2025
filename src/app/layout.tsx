@@ -1,7 +1,6 @@
 import Footer from '@/components/footer'
 import Header from '@/components/header'
-import PageTransition from '@/components/page-transition'
-import StairTransition from '@/components/stair-transition'
+import CurtainTransition from '@/components/curtain-transition'
 import { ThemeProvider } from '@/components/theme-provider'
 import { Toaster } from '@/components/ui/sonner'
 import { Metadata } from 'next'
@@ -48,8 +47,8 @@ export default async function RootLayout({
             disableTransitionOnChange
           >
             <Header />
-            <StairTransition />
-            <PageTransition>{children}</PageTransition>
+            <CurtainTransition />
+            {children}
             <Footer />
             <Toaster />
           </ThemeProvider>
