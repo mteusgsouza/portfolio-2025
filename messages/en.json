@@ -13,6 +13,7 @@
     "role": "Senior Web Developer",
     "greeting": "Hello, I'm",
     "intro": "I'm a developer with {years} years of professional experience, focused on front-end with React, Next.js and TypeScript and working full-stack on my own projects, where I also build AI into the product, such as assisted search and RAG-based tutors.",
+    "introShort": "{years} years building with React, Next.js and TypeScript, and bringing AI into the product.",
     "downloadCv": "Download CV"
   },
   "homePreview": {
@@ -26,10 +27,15 @@
     "resumeMore": "See full resume",
     "contactTitle": "Let's work together",
     "contactText": "Have a project in mind or want to bring AI into your product? Send me a message.",
-    "contactMore": "Go to contact"
+    "contactMore": "Go to contact",
+    "seeAll": "See all"
   },
   "skills": {
-    "title": "Skills"
+    "title": "Skills",
+    "front": "Front-end",
+    "back": "Back-end",
+    "ai": "AI",
+    "tools": "Tools"
   },
   "footer": {
     "rights": "All rights reserved."

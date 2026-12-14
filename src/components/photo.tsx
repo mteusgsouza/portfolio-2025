@@ -19,7 +19,7 @@ function Photo() {
             opacity: 1,
             transition: { delay: 1, duration: 0.4, ease: 'easeInOut' },
           }}
-          className="absolute h-[16rem] w-[16rem] mix-blend-lighten xl:h-[28rem] xl:w-[28rem]"
+          className="absolute h-[11rem] w-[11rem] sm:h-[16rem] sm:w-[16rem] mix-blend-lighten xl:h-[28rem] xl:w-[28rem]"
         >
           <Image
             src="/assets/profile.png"
@@ -32,7 +32,7 @@ function Photo() {
         </motion.div>
         {/* circle */}
         <motion.svg
-          className="h-[16rem] w-[16rem] xl:h-[28rem] xl:w-[28rem]"
+          className="h-[11rem] w-[11rem] sm:h-[16rem] sm:w-[16rem] xl:h-[28rem] xl:w-[28rem]"
           fill="transparent"
           viewBox="0 0 506 506"
           xmlns="http://www.w3.org/2000/svg"

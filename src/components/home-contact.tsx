@@ -17,9 +17,9 @@ function HomeContact() {
       <Reveal delay={0.1} className="flex-1">
         <div
           onMouseMove={trackSpotlight}
-          className="spotlight hover:border-accent/30 flex h-full flex-col justify-center gap-5 rounded-xl border border-white/10 bg-white/[0.03] p-6 transition-colors duration-500 xl:p-8"
+          className="spotlight hover:border-accent/30 flex h-full flex-col justify-center gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-5 transition-colors sm:gap-5 sm:p-6 duration-500 xl:p-8"
         >
-          <p className="text-white/80">{t('contactText')}</p>
+          <p className="hidden text-white/80 sm:block">{t('contactText')}</p>
           <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-x-8">
             <a
               href="mailto:mteus.g.souza@gmail.com"

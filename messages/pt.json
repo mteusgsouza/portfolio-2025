@@ -13,6 +13,7 @@
     "role": "Desenvolvedor Web Sênior",
     "greeting": "Olá, eu sou",
     "intro": "Sou desenvolvedor com {years} anos de experiência profissional, focado em front-end com React, Next.js e TypeScript e atuando full-stack nos meus projetos, onde também integro IA ao produto, como busca assistida e tutores com RAG.",
+    "introShort": "{years} anos criando com React, Next.js e TypeScript, e levando IA para dentro do produto.",
     "downloadCv": "Baixar currículo"
   },
   "homePreview": {
@@ -26,10 +27,15 @@
     "resumeMore": "Ver currículo completo",
     "contactTitle": "Vamos trabalhar juntos",
     "contactText": "Tem um projeto em mente ou quer levar IA para o seu produto? Me mande uma mensagem.",
-    "contactMore": "Ir para o contato"
+    "contactMore": "Ir para o contato",
+    "seeAll": "Ver tudo"
   },
   "skills": {
-    "title": "Habilidades"
+    "title": "Habilidades",
+    "front": "Front-end",
+    "back": "Back-end",
+    "ai": "IA",
+    "tools": "Ferramentas"
   },
   "footer": {
     "rights": "Todos os direitos reservados."

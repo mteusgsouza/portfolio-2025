@@ -1,5 +1,5 @@
 import Photo from '@/components/photo';
-import Skills from '@/components/skills';
+import HomeSkills from '@/components/home-skills';
 import HomeServices from '@/components/home-services';
 import HomeProjects from '@/components/home-projects';
 import HomeClosing from '@/components/home-closing';
@@ -23,8 +23,8 @@ export default async function Home() {
       <div className="container">
         <div className="flex flex-col xl:flex-row justify-between items-center xl:pt-8 xl:pb-20">
           <div className="text-center xl:text-left order-2 xl:order-none">
-            <span className='text-xl'>{t('role')}</span>
-            <h1 className="h1 mb-6">
+            <span className='text-base xl:text-xl'>{t('role')}</span>
+            <h1 className="h1 mb-4 xl:mb-6">
               {t('greeting')} <br />
               {isJa ? (
                 <span className="text-accent">
@@ -34,8 +34,9 @@ export default async function Home() {
                 <span className="text-accent">Mateus Souza</span>
               )}
             </h1>
-            <p className="max-w-[31.25rem] mb-9 text-white/80">
-              {t('intro', { years: getYearsOfExperience() })}
+            <p className="max-w-[31.25rem] mb-7 text-sm text-white/80 xl:mb-9 xl:text-base">
+              <span className="sm:hidden">{t('introShort', { years: getYearsOfExperience() })}</span>
+              <span className="hidden sm:inline">{t('intro', { years: getYearsOfExperience() })}</span>
             </p>
             <div className='flex flex-col xl:flex-row items-center gap-8'>
               <a href={cvHref(isLocale(locale) ? locale : defaultLocale)} target='_blank' rel='noopener noreferrer' download>
@@ -53,14 +54,12 @@ export default async function Home() {
               </div>
             </div>
           </div>
-          <div className='order-1 xl:order-none mb-8 xl:mb-0'>
+          <div className='order-1 xl:order-none mb-6 xl:mb-0'>
             <Photo />
           </div>
         </div>
       </div>
-      <div className="xl:pb-20">
-        <Skills />
-      </div>
+      <HomeSkills />
       <HomeServices />
       <HomeProjects />
       <HomeClosing />

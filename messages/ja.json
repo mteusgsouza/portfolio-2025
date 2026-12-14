@@ -13,6 +13,7 @@
     "role": "シニアWebデベロッパー",
     "greeting": "はじめまして",
     "intro": "実務経験{years}年のエンジニアです。React、Next.js、TypeScriptによるフロントエンドを軸に、個人プロジェクトではフルスタックで開発し、AIアシスト検索やRAGを使ったチューターなど、AIをプロダクトに組み込んでいます。",
+    "introShort": "React・Next.js・TypeScriptでの開発経験{years}年。AIをプロダクトに組み込んでいます。",
     "downloadCv": "履歴書をダウンロード"
   },
   "homePreview": {
@@ -26,10 +27,15 @@
     "resumeMore": "経歴をすべて見る",
     "contactTitle": "一緒にお仕事しませんか",
     "contactText": "作りたいプロダクトがある方や、AIを導入したい方は、お気軽にご連絡ください。",
-    "contactMore": "お問い合わせへ"
+    "contactMore": "お問い合わせへ",
+    "seeAll": "すべて見る"
   },
   "skills": {
-    "title": "スキル"
+    "title": "スキル",
+    "front": "フロントエンド",
+    "back": "バックエンド",
+    "ai": "AI",
+    "tools": "ツール"
   },
   "footer": {
     "rights": "無断転載を禁じます。"

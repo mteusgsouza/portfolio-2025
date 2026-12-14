@@ -21,9 +21,10 @@ function HomeProjects() {
   return (
     <HomeSection>
       <HomeSectionHeader href="/work" title={t('workTitle')} moreLabel={t('workMore')} />
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
-        {featured.map((project, index) => (
-          <Reveal key={project.num} delay={0.05 + index * 0.08}>
+      <Reveal delay={0.05}>
+      <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] md:mx-0 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible md:px-0 md:pb-0 [&::-webkit-scrollbar]:hidden">
+        {featured.map((project) => (
+          <div key={project.num} className="w-[80%] shrink-0 snap-start md:w-auto">
             <Link
               href="/work"
               onMouseMove={trackSpotlight}
@@ -49,9 +50,9 @@ function HomeProjects() {
                   {project.category}
                 </span>
               </div>
-              <div className="flex flex-col gap-2 p-5">
+              <div className="flex flex-col gap-2 p-4 xl:p-5">
                 <div className="flex items-center justify-between gap-4">
-                  <h3 className="group-hover:text-accent text-xl font-bold transition-colors duration-500">
+                  <h3 className="group-hover:text-accent text-lg font-bold xl:text-xl transition-colors duration-500">
                     {project.title}
                   </h3>
                   <span className="text-outline text-2xl font-extrabold text-transparent">
@@ -63,9 +64,10 @@ function HomeProjects() {
                 </p>
               </div>
             </Link>
-          </Reveal>
+          </div>
         ))}
       </div>
+      </Reveal>
     </HomeSection>
   )
 }
