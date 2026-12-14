@@ -1,5 +1,5 @@
 'use client'
-import { HomeSection, HomeSectionTitle, HomeSeeMore } from '@/components/home-section'
+import { HomeSection, HomeSectionHeader } from '@/components/home-section'
 import Reveal from '@/components/reveal'
 import type { Locale } from '@/i18n/locale'
 import { trackSpotlight } from '@/lib/spotlight'
@@ -20,7 +20,7 @@ function HomeProjects() {
 
   return (
     <HomeSection>
-      <HomeSectionTitle title={t('workTitle')} />
+      <HomeSectionHeader href="/work" title={t('workTitle')} moreLabel={t('workMore')} />
       <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
         {featured.map((project, index) => (
           <Reveal key={project.num} delay={0.05 + index * 0.08}>
@@ -66,7 +66,6 @@ function HomeProjects() {
           </Reveal>
         ))}
       </div>
-      <HomeSeeMore href="/work" label={t('workMore')} />
     </HomeSection>
   )
 }

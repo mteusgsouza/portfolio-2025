@@ -2,8 +2,7 @@ import Photo from '@/components/photo';
 import Skills from '@/components/skills';
 import HomeServices from '@/components/home-services';
 import HomeProjects from '@/components/home-projects';
-import HomeResume from '@/components/home-resume';
-import HomeContact from '@/components/home-contact';
+import HomeClosing from '@/components/home-closing';
 import Social from '@/components/social';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -64,8 +63,7 @@ export default async function Home() {
       </div>
       <HomeServices />
       <HomeProjects />
-      <HomeResume />
-      <HomeContact />
+      <HomeClosing />
       {/* <Stats /> */}
       {/* <ModeToggle/> */}
     </div>

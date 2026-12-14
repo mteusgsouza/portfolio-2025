@@ -1,32 +1,31 @@
 'use client'
-import { HomeSection } from '@/components/home-section'
+import { HomeSectionHeader } from '@/components/home-section'
 import Reveal from '@/components/reveal'
+import { Button } from '@/components/ui/button'
 import { trackSpotlight } from '@/lib/spotlight'
 import { useTranslations } from 'next-intl'
 import Link from 'next/link'
 import { BsArrowRight, BsEnvelope, BsWhatsapp } from 'react-icons/bs'
 
+/** Contact call to action. A column of HomeClosing. */
 function HomeContact() {
   const t = useTranslations('homePreview')
 
   return (
-    <HomeSection>
-      <Reveal>
+    <div className="flex flex-col">
+      <HomeSectionHeader href="/contact" title={t('contactTitle')} />
+      <Reveal delay={0.1} className="flex-1">
         <div
           onMouseMove={trackSpotlight}
-          className="spotlight hover:border-accent/30 mx-auto flex max-w-4xl flex-col items-center gap-6 rounded-xl border border-white/10 bg-white/[0.03] p-8 text-center transition-colors duration-500 xl:p-12"
+          className="spotlight hover:border-accent/30 flex h-full flex-col justify-center gap-5 rounded-xl border border-white/10 bg-white/[0.03] p-6 transition-colors duration-500 xl:p-8"
         >
-          <h2 className="text-2xl font-bold text-balance sm:text-3xl">
-            {t('contactTitle')}
-          </h2>
-          <div className="w-20 border-b border-white/50" />
-          <p className="max-w-xl text-white/80">{t('contactText')}</p>
-          <div className="flex flex-col items-center gap-4 sm:flex-row sm:gap-8">
+          <p className="text-white/80">{t('contactText')}</p>
+          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-x-8">
             <a
               href="mailto:mteus.g.souza@gmail.com"
               className="hover:text-accent inline-flex items-center gap-2 text-white/80 transition-colors"
             >
-              <BsEnvelope className="text-accent" />
+              <BsEnvelope className="text-accent shrink-0" />
               mteus.g.souza@gmail.com
             </a>
             <a
@@ -35,20 +34,19 @@ function HomeContact() {
               rel="noopener noreferrer"
               className="hover:text-accent inline-flex items-center gap-2 text-white/80 transition-colors"
             >
-              <BsWhatsapp className="text-accent" />
+              <BsWhatsapp className="text-accent shrink-0" />
               WhatsApp
             </a>
           </div>
-          <Link
-            href="/contact"
-            className="group/more text-accent hover:text-accent-hover mt-2 inline-flex items-center gap-2 text-sm font-medium tracking-[0.125rem] uppercase transition-colors"
-          >
-            {t('contactMore')}
-            <BsArrowRight className="transition-transform duration-300 group-hover/more:translate-x-1" />
-          </Link>
+          <Button asChild variant="outline" size="md" className="mt-1 gap-2 self-start">
+            <Link href="/contact">
+              {t('contactMore')}
+              <BsArrowRight />
+            </Link>
+          </Button>
         </div>
       </Reveal>
-    </HomeSection>
+    </div>
   )
 }
 

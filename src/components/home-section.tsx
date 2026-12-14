@@ -3,34 +3,58 @@ import Reveal from '@/components/reveal'
 import Link from 'next/link'
 import { BsArrowRight } from 'react-icons/bs'
 
-/** Centered section title with the short rule below, as in Skills. */
-export function HomeSectionTitle({ title }: { title: string }) {
-  return (
-    <Reveal>
-      <h2 className="mb-5 text-center text-3xl font-bold">{title}</h2>
-      <div className="mx-auto mb-10 w-20 border-b border-white/50" />
-    </Reveal>
-  )
+type HomeSectionHeaderProps = {
+  /** Route of the full page, shown as the eyebrow (echoes the page curtain). */
+  href: string
+  title: string
+  /** "See more" label; omit to leave the link out of the header. */
+  moreLabel?: string
 }
 
-/** "See more" link that closes each preview and leads to the full page. */
+/** "See more" link that leads to the full page. */
 export function HomeSeeMore({ href, label }: { href: string; label: string }) {
   return (
-    <Reveal delay={0.1} className="mt-10 flex justify-center">
-      <Link
-        href={href}
-        className="group/more text-accent hover:text-accent-hover inline-flex items-center gap-2 text-sm font-medium tracking-[0.125rem] uppercase transition-colors"
-      >
-        {label}
-        <BsArrowRight className="transition-transform duration-300 group-hover/more:translate-x-1" />
-      </Link>
+    <Link
+      href={href}
+      className="group/more text-accent hover:text-accent-hover inline-flex shrink-0 items-center gap-2 text-sm font-medium tracking-[0.125rem] uppercase transition-colors"
+    >
+      {label}
+      <BsArrowRight className="transition-transform duration-300 group-hover/more:translate-x-1" />
+    </Link>
+  )
+}
+
+/**
+ * Shared header of the home previews: a divider with an accent segment,
+ * the page route as eyebrow, the title and the link to the full page.
+ */
+export function HomeSectionHeader({ href, title, moreLabel }: HomeSectionHeaderProps) {
+  return (
+    <Reveal className="relative mb-8 border-t border-white/10 pt-8 xl:mb-10">
+      <span className="bg-accent absolute -top-px left-0 h-px w-16" />
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div className="flex flex-col gap-2">
+          <span className="text-accent text-sm">
+            {href}
+            <span className="animate-pulse">_</span>
+          </span>
+          <h2 className="text-3xl font-bold xl:text-4xl">{title}</h2>
+        </div>
+        {moreLabel && <HomeSeeMore href={href} label={moreLabel} />}
+      </div>
     </Reveal>
   )
 }
 
-export function HomeSection({ children }: { children: React.ReactNode }) {
+export function HomeSection({
+  children,
+  className,
+}: {
+  children: React.ReactNode
+  className?: string
+}) {
   return (
-    <section className="py-12 xl:py-16">
+    <section className={className ?? 'py-10 xl:py-14'}>
       <div className="container mx-auto">{children}</div>
     </section>
   )
